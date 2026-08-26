@@ -1,3 +1,14 @@
-body {
- text-align: center;
+body { }
+
+.two-column-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.no-margin {
+    margin: 0;
+}
+
+.small-margin {
+    margin: 5px;
 }
