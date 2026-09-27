@@ -3,6 +3,10 @@ body { }
 .two-column-list {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+    li {
+        color: #009688;
+    }
+
 }
 
 .no-margin {
